@@ -1,0 +1,236 @@
+/* ==========================================
+   CODEVAULT - THÈME CLAIR
+   ========================================== */
+
+QMainWindow, QWidget, QDialog {
+    background-color: #f5f6f8;
+    color: #24262b;
+}
+
+QLabel {
+    background-color: transparent;
+}
+
+/* Champs de saisie */
+
+QLineEdit, QComboBox, QSpinBox {
+    background-color: #ffffff;
+    color: #24262b;
+    border: 1px solid #c8cbd0;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus {
+    border: 1px solid #3574f0;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #ffffff;
+    color: #24262b;
+    selection-background-color: #dce8fc;
+    selection-color: #24262b;
+}
+
+/* Éditeur de code */
+
+QPlainTextEdit, QTextEdit {
+    background-color: #ffffff;
+    color: #24262b;
+    border: 1px solid #d5d7dc;
+    border-radius: 6px;
+    selection-background-color: #c4dcff;
+    selection-color: #24262b;
+}
+
+/* Listes et catégories */
+
+QListWidget, QTreeWidget {
+    background-color: #ffffff;
+    color: #24262b;
+    border: 1px solid #d5d7dc;
+    border-radius: 6px;
+    outline: none;
+    show-decoration-selected: 1;
+}
+
+QListWidget::item, QTreeWidget::item {
+    padding: 8px 4px;
+    border: none;
+}
+
+QListWidget::item:hover, QTreeWidget::item:hover {
+    background-color: #eef1f5;
+}
+
+QListWidget::item:selected, QTreeWidget::item:selected {
+    background-color: #dce8fc;
+    color: #174ea6;
+    border: none;
+}
+
+/* Boutons */
+
+QPushButton, QToolButton {
+    background-color: #ffffff;
+    color: #24262b;
+    border: 1px solid #c8cbd0;
+    border-radius: 6px;
+    padding: 8px 14px;
+}
+
+QPushButton:hover, QToolButton:hover {
+    background-color: #e8edf5;
+}
+
+QPushButton:pressed, QToolButton:pressed {
+    background-color: #dce3ed;
+}
+
+QPushButton:disabled {
+    background-color: #eeeeee;
+    color: #a0a0a0;
+}
+
+QPushButton#saveButton {
+    background-color: #3574f0;
+    color: #ffffff;
+    border: none;
+}
+
+QPushButton#saveButton:hover {
+    background-color: #2864dc;
+}
+
+QPushButton#deleteButton {
+    background-color: #fff0f0;
+    color: #c62828;
+    border: 1px solid #efb8b8;
+}
+
+QPushButton#deleteButton:hover {
+    background-color: #ffdddd;
+}
+
+QPushButton#deleteButton:disabled {
+    background-color: #eeeeee;
+    color: #a0a0a0;
+    border: 1px solid #d5d7dc;
+}
+
+/* Menus */
+
+QMenuBar {
+    background-color: #f5f6f8;
+    color: #24262b;
+    border-bottom: 1px solid #d5d7dc;
+}
+
+QMenuBar::item {
+    padding: 8px 12px;
+    background-color: transparent;
+}
+
+QMenuBar::item:selected {
+    background-color: #dce8fc;
+}
+
+QMenu {
+    background-color: #ffffff;
+    color: #24262b;
+    border: 1px solid #d5d7dc;
+    padding: 5px;
+}
+
+QMenu::item {
+    padding: 8px 25px;
+    border-radius: 4px;
+}
+
+QMenu::item:selected {
+    background-color: #dce8fc;
+}
+
+QMenu::separator {
+    height: 1px;
+    background-color: #d5d7dc;
+    margin: 5px;
+}
+
+/* Onglets */
+
+QTabWidget::pane {
+    border: 1px solid #d5d7dc;
+    background-color: #ffffff;
+    border-radius: 5px;
+}
+
+QTabBar::tab {
+    background-color: #f5f6f8;
+    color: #555860;
+    padding: 12px 18px;
+    border-bottom: 2px solid transparent;
+}
+
+QTabBar::tab:selected {
+    background-color: #ffffff;
+    color: #3574f0;
+    border-bottom: 2px solid #3574f0;
+}
+
+QTabBar::tab:hover {
+    background-color: #e8edf5;
+}
+
+/* Barres de défilement */
+
+QScrollBar:vertical {
+    background-color: #f5f6f8;
+    width: 10px;
+    border: none;
+}
+
+QScrollBar:horizontal {
+    background-color: #f5f6f8;
+    height: 10px;
+    border: none;
+}
+
+QScrollBar::handle {
+    background-color: #c8cbd0;
+    border-radius: 5px;
+    min-height: 25px;
+    min-width: 25px;
+}
+
+QScrollBar::handle:hover {
+    background-color: #a6aab0;
+}
+
+QScrollBar::add-line, QScrollBar::sub-line {
+    width: 0px;
+    height: 0px;
+}
+
+/* Séparateurs */
+
+QSplitter::handle {
+    background-color: #d5d7dc;
+}
+
+QSplitter::handle:hover {
+    background-color: #3574f0;
+}
+
+/* Barre de statut */
+
+QStatusBar {
+    background-color: #f5f6f8;
+    color: #555860;
+    border-top: 1px solid #d5d7dc;
+}
+
+QCheckBox {
+    spacing: 8px;
+    background-color: transparent;
+}
