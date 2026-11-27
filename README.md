@@ -1,5 +1,10 @@
 # CodeVault
 
+![Licence MIT](https://img.shields.io/badge/Licence-MIT-green.svg)
+![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
+![Python](https://img.shields.io/badge/Python-3.12-blue.svg)
+![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon-black.svg)
+
 **Votre bibliothèque personnelle de code source.**
 
 CodeVault est une application de bureau permettant aux développeurs de centraliser, organiser, retrouver et conserver leurs morceaux de code dans un environnement local, moderne et personnalisable.
@@ -212,4 +217,14 @@ GitHub : https://github.com/II-Luc-II
 
 ## Licence
 
-Voir le fichier LICENSE.
+CodeVault est un logiciel libre et open source distribué
+sous licence MIT.
+
+Vous êtes libre d'utiliser, de modifier et de redistribuer
+ce logiciel, y compris à des fins commerciales, sous
+réserve de respecter les conditions de la licence.
+
+Pour plus d'informations, consultez le fichier
+[LICENSE](LICENSE).
+
+Copyright © 2026 Luc Bélier.
